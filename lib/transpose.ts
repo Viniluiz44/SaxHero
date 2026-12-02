@@ -1,0 +1,1 @@
+export const transposeForAlto=(m:number)=>m+9;

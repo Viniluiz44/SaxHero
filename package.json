@@ -1,0 +1,6 @@
+{
+  "name":"saxhero",
+  "private":true,
+  "scripts":{"dev":"next dev","build":"next build","start":"next start"},
+  "dependencies":{"next":"latest","react":"latest","react-dom":"latest","@tonejs/midi":"^2.0.28","tone":"^15.0.4"}
+}

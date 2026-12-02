@@ -1,0 +1,1 @@
+export interface SongNote{midi:number;name:string;time:number;duration:number;}

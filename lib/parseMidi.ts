@@ -1,0 +1,2 @@
+import {Midi} from "@tonejs/midi";
+export async function parseMidi(file:File){const b=await file.arrayBuffer(); const midi=new Midi(b); const notes:any[]=[]; midi.tracks.forEach(t=>t.notes.forEach(n=>notes.push({midi:n.midi,name:n.name,time:n.time,duration:n.duration}))); return notes;}

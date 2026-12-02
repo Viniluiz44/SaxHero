@@ -1,0 +1,1 @@
+export default function Highway({notes}:any){return <div style={{position:"relative",height:"700px",background:"black",overflow:"auto"}}>{notes.map((n:any,i:number)=><div key={i} style={{position:"absolute",left:(n.midi-50)*12,top:n.time*120,width:30,height:n.duration*150,background:"yellow"}} />)}</div>}
