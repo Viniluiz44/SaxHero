@@ -1,6 +1,23 @@
 {
-  "name":"saxhero",
-  "private":true,
-  "scripts":{"dev":"next dev","build":"next build","start":"next start"},
-  "dependencies":{"next":"latest","react":"latest","react-dom":"latest","@tonejs/midi":"^2.0.28","tone":"^15.0.4"}
+  "name": "saxhero",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@tonejs/midi": "^2.0.28",
+    "gsap": "^3.15.1",
+    "next": "latest",
+    "pixi.js": "^8.23.0",
+    "react": "latest",
+    "react-dom": "latest",
+    "tone": "^15.0.4"
+  },
+  "devDependencies": {
+    "@types/node": "26.6.11",
+    "@types/react": "19.3.3",
+    "typescript": "7.0.2"
+  }
 }
